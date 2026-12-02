@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">سعودي عقار</string>
+    <string name="welcome_title">سعودي عقار ERP</string>
+    <string name="welcome_subtitle">نظام إدارة العقارات والمحاسبة</string>
+    <string name="welcome_connect">اربط تطبيقك بنظامك عن طريق الماسح</string>
+    <string name="welcome_hint">امسح رمز QR الخاص بنظام شركتك مرة واحدة فقط. سيتذكره التطبيق ويفتحه مباشرة في المرة القادمة.</string>
+    <string name="scan_qr">مسح رمز QR</string>
+    <string name="try_demo">تجربة النسخة التجريبية</string>
+    <string name="enter_manually">إدخال العنوان يدويًا</string>
+    <string name="manual_title">عنوان النظام</string>
+    <string name="manual_hint">https://your-company.example.com/erp</string>
+    <string name="connect">ربط</string>
+    <string name="cancel">إلغاء</string>
+    <string name="invalid_code">هذا الرمز ليس عنوان نظام صحيحًا.</string>
+    <string name="scanner_unavailable">الماسح غير متاح على هذا الجهاز. يرجى إدخال العنوان يدويًا.</string>
+    <string name="demo">تجريبي</string>
+    <string name="demo_banner">النسخة التجريبية – المستخدم: a، كلمة المرور: a</string>
+    <string name="menu_refresh">تحديث</string>
+    <string name="menu_scan">مسح رمز آخر</string>
+    <string name="menu_demo">فتح النسخة التجريبية</string>
+    <string name="menu_disconnect">قطع الاتصال</string>
+    <string name="menu_connect">ربط نظامي</string>
+    <string name="disconnect_title">قطع الاتصال بهذا النظام؟</string>
+    <string name="disconnect_message">سيتم حذف العنوان المحفوظ وبيانات الدخول من هذا الجهاز.</string>
+    <string name="error_title">تعذّر الوصول إلى نظامك</string>
+    <string name="error_message">تحقق من اتصال الإنترنت، أو تأكد من صحة عنوان النظام.</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="change_system">مسح رمز جديد</string>
+    <string name="downloading">جارٍ التنزيل…</string>
+    <string name="no_app_found">لا يوجد تطبيق لفتح هذا الرابط.</string>
+    <string name="privacy_policy">سياسة الخصوصية</string>
+</resources>

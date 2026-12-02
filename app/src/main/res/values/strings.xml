@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Saudiakar ERP</string>
+    <string name="welcome_title">Saudiakar ERP</string>
+    <string name="welcome_subtitle">Real estate and accounting management</string>
+    <string name="welcome_connect">Connect your application using the scanner</string>
+    <string name="welcome_hint">Scan the QR code of your company\'s system once. The app remembers it, so next time it opens straight away.</string>
+    <string name="scan_qr">Scan QR code</string>
+    <string name="try_demo">Try the demo</string>
+    <string name="enter_manually">Enter address manually</string>
+    <string name="manual_title">System address</string>
+    <string name="manual_hint">https://your-company.example.com/erp</string>
+    <string name="connect">Connect</string>
+    <string name="cancel">Cancel</string>
+    <string name="invalid_code">This QR code is not a valid system address.</string>
+    <string name="scanner_unavailable">The scanner is not available on this device. Please enter the address manually.</string>
+    <string name="demo">Demo</string>
+    <string name="demo_banner">Demo mode – user: a, password: a</string>
+    <string name="menu_refresh">Refresh</string>
+    <string name="menu_scan">Scan another code</string>
+    <string name="menu_demo">Open the demo</string>
+    <string name="menu_disconnect">Disconnect</string>
+    <string name="menu_connect">Connect my system</string>
+    <string name="disconnect_title">Disconnect this system?</string>
+    <string name="disconnect_message">The saved address and sign-in will be removed from this device.</string>
+    <string name="error_title">Can\'t reach your system</string>
+    <string name="error_message">Check your internet connection, or make sure the system address is correct.</string>
+    <string name="retry">Try again</string>
+    <string name="change_system">Scan a new code</string>
+    <string name="downloading">Downloading…</string>
+    <string name="no_app_found">No app can open this link.</string>
+    <string name="privacy_policy">Privacy policy</string>
+</resources>

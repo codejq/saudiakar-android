@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سعودي عقار ERP – تطبيق الجوال | Saudiakar ERP mobile app</title>
+<meta name="description" content="تطبيق سعودي عقار ERP لإدارة العقارات والمحاسبة: اربط نظام شركتك بمسح رمز QR.">
+<link rel="icon" href="icon.png">
+<style>
+  :root{--b:#2264a5;--d:#143f6b;--l:#2f7fcb}
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:#14263a;background:#f5f8fc;line-height:1.7}
+  header{background:linear-gradient(135deg,var(--l),var(--b) 55%,var(--d));color:#fff;text-align:center;padding:56px 20px 72px}
+  header img{width:120px;height:120px;border-radius:28px;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+  h1{margin:18px 0 6px;font-size:2.1rem} header p{margin:0;opacity:.9;font-size:1.1rem}
+  .btns{margin-top:26px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:14px 22px;border-radius:14px;font-weight:700;text-decoration:none}
+  .p{background:#fff;color:var(--b)} .s{border:2px solid #fff;color:#fff}
+  main{max-width:980px;margin:-40px auto 0;padding:0 20px 60px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+  .card{background:#fff;border-radius:20px;padding:22px;box-shadow:0 6px 20px rgba(20,38,58,.08)}
+  .card b{display:block;font-size:1.1rem;margin-bottom:4px;color:var(--b)}
+  .shots{display:flex;gap:14px;overflow-x:auto;padding:24px 2px}
+  .shots img{height:420px;border-radius:22px;box-shadow:0 8px 24px rgba(20,38,58,.18)}
+  .en{direction:ltr;text-align:left}
+  footer{text-align:center;color:#5b6b7c;padding:24px;font-size:.9rem} a{color:var(--b)}
+</style>
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="Saudiakar ERP">
+  <h1>سعودي عقار ERP</h1>
+  <p>نظام إدارة العقارات والمحاسبة – على جوالك</p>
+  <div class="btns">
+    <a class="btn p" href="https://play.google.com/store/apps/details?id=com.piisoft.saudiakar">Google Play</a>
+    <a class="btn s" href="https://github.com/codejq/saudiakar-android/releases/latest">تنزيل APK</a>
+    <a class="btn s" href="https://aqary.quantum-billing.com/aqary">النسخة التجريبية</a>
+  </div>
+</header>
+<main>
+  <div class="cards">
+    <div class="card"><b>📷 ربط بمسح رمز QR</b>امسح رمز نظام شركتك مرة واحدة، وسيفتحه التطبيق مباشرة في كل مرة.</div>
+    <div class="card"><b>▶️ نسخة تجريبية</b>جرّب النظام فورًا (المستخدم: a، كلمة المرور: a).</div>
+    <div class="card"><b>📎 مرفقات وتقارير</b>رفع المرفقات وتنزيل التقارير وملفات PDF من داخل التطبيق.</div>
+    <div class="card"><b>🔒 خصوصية</b>بدون إعلانات أو تتبع. بياناتك تبقى على خادم شركتك.</div>
+  </div>
+  <div class="shots" id="shots"></div>
+  <div class="card en">
+    <b>Saudiakar ERP mobile app</b>
+    Real estate and accounting management on your phone. Connect your company's system once by scanning its QR code; the app remembers it.
+    Try the demo with user <code>a</code> and password <code>a</code>. No ads, no tracking.
+  </div>
+</main>
+<footer>
+  © Quantum Billing, LLC · <a href="privacy.html">سياسة الخصوصية – Privacy policy</a> · <a href="https://github.com/codejq/saudiakar-android">Source code</a>
+</footer>
+<script>
+  ['01','02','03','04'].forEach(function(n){var i=new Image();i.alt='';i.loading='lazy';i.src='screenshots/'+n+'.png';i.onerror=function(){i.remove()};document.getElementById('shots').appendChild(i)});
+</script>
+</body>
+</html>

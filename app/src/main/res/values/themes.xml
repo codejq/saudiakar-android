@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Saudiakar" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/brand</item>
+        <item name="colorOnPrimary">@color/on_brand</item>
+        <item name="colorPrimaryContainer">#D6E6F7</item>
+        <item name="colorSecondary">@color/brand_light</item>
+        <item name="android:windowBackground">@color/surface</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <style name="Theme.Saudiakar.Welcome">
+        <item name="android:windowBackground">@drawable/welcome_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
