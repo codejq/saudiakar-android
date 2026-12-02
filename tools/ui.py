@@ -28,6 +28,7 @@ for attempt in range(6):
     if cmd == "tap-text":
         want = sys.argv[2].lower()
         hit = [n for n in ns if want in (n["text"] + " " + n["desc"]).lower()]
+        hit.sort(key=lambda n: 0 if n["cls"].endswith("Button") else 1)
         if hit: tap(hit[0]); print("tapped", hit[0]["text"] or hit[0]["desc"]); break
     if cmd == "tap-edit":
         eds = [n for n in ns if n["cls"] == "android.widget.EditText"]

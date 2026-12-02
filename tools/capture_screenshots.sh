@@ -14,7 +14,8 @@ python3 tools/ui.py tap-edit 0; adb shell input keyevent KEYCODE_MOVE_END; adb s
 python3 tools/ui.py tap-edit 1; adb shell input keyevent KEYCODE_MOVE_END; adb shell input keyevent --longpress 67 67 67 67 67 67 67 67 67 67; adb shell input text a
 adb shell input keyevent KEYCODE_BACK
 python3 tools/ui.py tap-text "تسجيل الدخول"
-shot 03_dashboard 20
+shot 03_dashboard 25
+python3 tools/ui.py list > "$OUT/ui_after_login.txt"
 adb shell input swipe 540 1700 540 700 400
 shot 04_dashboard_scrolled 5
 python3 tools/ui.py tap-text "More options"
